@@ -1,19 +1,24 @@
-# 🎈 Blank app template
+# 🎬 Video Maker Web App
 
-A simple Streamlit app template for you to modify!
+A Streamlit web app that creates downloadable video-style animations from text scenes.
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://blank-app-template.streamlit.app/)
+## Features
 
-### How to run it on your own machine
+- Define multiple scenes with custom text, duration, and background color.
+- Configure output resolution and FPS.
+- Render MP4 when `ffmpeg` is available, with automatic GIF fallback.
+- Preview and download the generated output.
 
-1. Install the requirements
+## Run locally
 
+1. Install dependencies:
+
+   ```bash
+   pip install -r requirements.txt
    ```
-   $ pip install -r requirements.txt
-   ```
 
-2. Run the app
+2. Start the app:
 
-   ```
-   $ streamlit run streamlit_app.py
+   ```bash
+   streamlit run streamlit_app.py
    ```
